@@ -26,3 +26,4 @@ sudo mv monaco /usr/local/bin/
 ```bash
 docker pull ghcr.io/lekpamartin/dynatrace-monaco:main
 ```
+Le Dockerfile utilisé est disponible dans ce repo
